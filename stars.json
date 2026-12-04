@@ -1,39 +1,51 @@
 [
   {
+    "full_name": "driceroland/Search",
+    "stargazers_count": 4572,
+    "open_issues_count": 42,
+    "forks_count": 533
+  },
+  {
+    "full_name": "shuding/cobe",
+    "stargazers_count": 6107,
+    "open_issues_count": 41,
+    "forks_count": 364
+  },
+  {
     "full_name": "saghul/txiki.js",
-    "stargazers_count": 3333,
-    "open_issues_count": 32,
+    "stargazers_count": 3337,
+    "open_issues_count": 35,
     "forks_count": 240
   },
   {
     "full_name": "enspirit/elo",
-    "stargazers_count": 176,
-    "open_issues_count": 3,
+    "stargazers_count": 177,
+    "open_issues_count": 4,
     "forks_count": 18
   },
   {
     "full_name": "phosphor-icons/homepage",
-    "stargazers_count": 7888,
-    "open_issues_count": 527,
+    "stargazers_count": 7897,
+    "open_issues_count": 529,
     "forks_count": 233
   },
   {
     "full_name": "run-llama/liteparse",
-    "stargazers_count": 13555,
-    "open_issues_count": 88,
-    "forks_count": 960
+    "stargazers_count": 13604,
+    "open_issues_count": 96,
+    "forks_count": 966
   },
   {
     "full_name": "opengeos/GeoLibre",
-    "stargazers_count": 9187,
-    "open_issues_count": 6,
-    "forks_count": 1048
+    "stargazers_count": 9214,
+    "open_issues_count": 11,
+    "forks_count": 1054
   },
   {
     "full_name": "1Panel-dev/1Panel",
-    "stargazers_count": 37570,
-    "open_issues_count": 304,
-    "forks_count": 3424
+    "stargazers_count": 37593,
+    "open_issues_count": 308,
+    "forks_count": 3429
   },
   {
     "full_name": "iannuttall/unclaimed",
@@ -43,21 +55,21 @@
   },
   {
     "full_name": "xxtomm/spell-ui",
-    "stargazers_count": 1386,
+    "stargazers_count": 1389,
     "open_issues_count": 0,
     "forks_count": 39
   },
   {
     "full_name": "firecrawl/firecrawl",
-    "stargazers_count": 214315,
-    "open_issues_count": 859,
-    "forks_count": 11408
+    "stargazers_count": 216689,
+    "open_issues_count": 875,
+    "forks_count": 11608
   },
   {
     "full_name": "pierridotite/mobile-agent-testers",
-    "stargazers_count": 2994,
-    "open_issues_count": 8,
-    "forks_count": 327
+    "stargazers_count": 3486,
+    "open_issues_count": 9,
+    "forks_count": 374
   },
   {
     "full_name": "jahedul-hasan-edu/git-baba",
@@ -67,7 +79,7 @@
   },
   {
     "full_name": "hayderkg/detent",
-    "stargazers_count": 61,
+    "stargazers_count": 64,
     "open_issues_count": 0,
     "forks_count": 3
   },
@@ -79,51 +91,51 @@
   },
   {
     "full_name": "ln-dev7/logos-apps",
-    "stargazers_count": 293,
+    "stargazers_count": 294,
     "open_issues_count": 4,
-    "forks_count": 31
+    "forks_count": 32
   },
   {
     "full_name": "bramus/rich-input",
-    "stargazers_count": 137,
+    "stargazers_count": 140,
     "open_issues_count": 4,
     "forks_count": 3
   },
   {
     "full_name": "benjitaylor/skills",
-    "stargazers_count": 4346,
-    "open_issues_count": 2,
-    "forks_count": 270
+    "stargazers_count": 4437,
+    "open_issues_count": 3,
+    "forks_count": 277
   },
   {
     "full_name": "langchain-ai/openwiki",
-    "stargazers_count": 18211,
-    "open_issues_count": 258,
-    "forks_count": 1338
+    "stargazers_count": 18253,
+    "open_issues_count": 261,
+    "forks_count": 1342
   },
   {
     "full_name": "OpenSelena/libreget",
-    "stargazers_count": 7613,
-    "open_issues_count": 14,
-    "forks_count": 983
+    "stargazers_count": 7695,
+    "open_issues_count": 18,
+    "forks_count": 988
   },
   {
     "full_name": "ibelick/ui-skills",
-    "stargazers_count": 11597,
+    "stargazers_count": 11686,
     "open_issues_count": 32,
-    "forks_count": 572
+    "forks_count": 573
   },
   {
     "full_name": "NVIDIA/SkillSpector",
-    "stargazers_count": 28414,
-    "open_issues_count": 191,
-    "forks_count": 2556
+    "stargazers_count": 28760,
+    "open_issues_count": 211,
+    "forks_count": 2596
   },
   {
     "full_name": "hypit-ai/hypit",
-    "stargazers_count": 32027,
+    "stargazers_count": 32387,
     "open_issues_count": 129,
-    "forks_count": 3792
+    "forks_count": 3841
   },
   {
     "full_name": "adewale/cfdoctor",
@@ -133,50 +145,38 @@
   },
   {
     "full_name": "gongnyang/awesome-ai-motion",
-    "stargazers_count": 395,
+    "stargazers_count": 398,
     "open_issues_count": 2,
-    "forks_count": 51
+    "forks_count": 52
   },
   {
     "full_name": "croffasia/itsaplan",
-    "stargazers_count": 2813,
-    "open_issues_count": 83,
-    "forks_count": 376
+    "stargazers_count": 2866,
+    "open_issues_count": 80,
+    "forks_count": 386
   },
   {
     "full_name": "Paymenter/Paymenter",
-    "stargazers_count": 2877,
-    "open_issues_count": 112,
-    "forks_count": 572
+    "stargazers_count": 2880,
+    "open_issues_count": 111,
+    "forks_count": 573
   },
   {
     "full_name": "awv-informatik/classcad-ai",
-    "stargazers_count": 203,
+    "stargazers_count": 204,
     "open_issues_count": 4,
     "forks_count": 15
   },
   {
     "full_name": "cporter202/social-media-scraping-apis",
-    "stargazers_count": 2900,
+    "stargazers_count": 2922,
     "open_issues_count": 2,
-    "forks_count": 552
+    "forks_count": 557
   },
   {
     "full_name": "morluto/rea",
-    "stargazers_count": 485841,
-    "open_issues_count": 1118,
-    "forks_count": 117720
-  },
-  {
-    "full_name": "xem/2Dphysics",
-    "stargazers_count": 33,
-    "open_issues_count": 0,
-    "forks_count": 0
-  },
-  {
-    "full_name": "nateherkai/scroll-craft",
-    "stargazers_count": 5624,
-    "open_issues_count": 33,
-    "forks_count": 791
+    "stargazers_count": 489147,
+    "open_issues_count": 1194,
+    "forks_count": 118236
   }
 ]
